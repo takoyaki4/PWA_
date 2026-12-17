@@ -1,0 +1,25 @@
+
+{
+    "name": "モグラたたきゲーム",
+    "short_name": "モグラたたき",
+    "description": "30秒間でモグラをたくさん叩いて高得点を目指そう！",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#E8F7FF",
+    "theme_color": "#87CEEB",
+    "lang": "ja",
+    "icons": [
+        {
+            "src": "images/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "images/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
